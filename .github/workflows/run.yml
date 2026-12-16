@@ -10,9 +10,9 @@ jobs:
     permissions: write-all
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v6.1.0
       - name: Update articles
-        uses: huantt/article-listing@v1.1.0
+        uses: huantt/article-listing@v1.3.0
         with:
           username: craignicol
           limit: 10
